@@ -147,6 +147,19 @@ hardware/
     Mechanical and electrical designs
 ```
 
+## Documentation Wiki
+
+Detailed project documentation is available in [`docs/wiki`](docs/wiki/Home.md):
+
+- [Getting Started](docs/wiki/Getting-Started.md)
+- [Hardware Reference](docs/wiki/Hardware.md)
+- [Firmware Overview](docs/wiki/Firmware.md)
+- [Controls](docs/wiki/Controls.md)
+- [Safety](docs/wiki/Safety.md)
+- [Proof-of-Concept Programs](docs/wiki/Proof-of-Concepts.md)
+- [Calibration](docs/wiki/Calibration.md)
+- [Roadmap](docs/wiki/Roadmap.md)
+
 ---
 
 ## Future Work
