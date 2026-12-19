@@ -64,6 +64,14 @@ The project aims to develop a low-cost stability and navigation controller capab
 
 ---
 
+## Wiring Schematic
+
+![ROV wiring schematic](hardware/fritzing/rov-schematic.svg)
+
+[View the full-size SVG preview](hardware/fritzing/rov-schematic.svg) · [Open the editable Fritzing project](hardware/fritzing/rov-schematic.fzz).
+
+---
+
 ## Current System Architecture
 
 ```text

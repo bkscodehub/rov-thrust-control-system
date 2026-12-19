@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny" width="1in" height="0.72in" viewBox="0 0 100 72">
+  <g id="icon">
+    <rect x="14" y="6" width="72" height="60" rx="5" fill="#22549a" stroke="#142f59" stroke-width="2"/>
+    <rect x="37" y="22" width="27" height="27" rx="2" fill="#23272b" stroke="#b6a879" stroke-width="1"/>
+    <text x="50.5" y="37" text-anchor="middle" font-family="sans-serif" font-size="7" font-weight="bold" fill="#fff">MPU6050</text>
+    <text x="50" y="57" text-anchor="middle" font-family="sans-serif" font-size="6" fill="#fff">IMU BREAKOUT</text>
+  </g>
+</svg>

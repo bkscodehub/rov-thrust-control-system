@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny" width="3.54331in" height="2.95276in" viewBox="0 0 90 75">
+  <g id="breadboard">
+    <rect x="32" y="10" width="26" height="49" rx="1.5" fill="#22549a" stroke="#142f59" stroke-width="0.6"/>
+    <rect x="34" y="12" width="22" height="45" rx="0.8" fill="none" stroke="#7ea2d0" stroke-width="0.4"/>
+    <circle cx="36" cy="14" r="1.2" fill="#d9e3ed" stroke="#71808b" stroke-width="0.35"/>
+    <circle cx="54" cy="14" r="1.2" fill="#d9e3ed" stroke="#71808b" stroke-width="0.35"/>
+    <rect x="39" y="25" width="12" height="12" rx="1" fill="#25292d" stroke="#a9aa9f" stroke-width="0.45"/>
+    <text x="45" y="30.3" text-anchor="middle" font-family="sans-serif" font-size="2.1" fill="#f3f4ed">MPU</text>
+    <text x="45" y="34" text-anchor="middle" font-family="sans-serif" font-size="2.1" fill="#f3f4ed">6050</text>
+    <rect x="36" y="40" width="18" height="6" rx="0.7" fill="#1a2024" stroke="#92a9c5" stroke-width="0.4"/>
+    <text x="45" y="44" text-anchor="middle" font-family="sans-serif" font-size="2.1" fill="#e7eef7">GY-521</text>
+    <text x="45" y="49" text-anchor="middle" font-family="sans-serif" font-size="1.8" fill="#f3f4ed">ACCEL + GYRO</text>
+    <rect x="35.5" y="55" width="19" height="4" rx="0.25" fill="#242a30" stroke="#101416" stroke-width="0.3"/>
+    <text x="36.11" y="54.2" transform="rotate(-90 36.11 54.2)" text-anchor="middle" font-family="sans-serif" font-size="1.15" fill="#fff">VCC</text>
+    <text x="38.65" y="54.2" transform="rotate(-90 38.65 54.2)" text-anchor="middle" font-family="sans-serif" font-size="1.15" fill="#fff">GND</text>
+    <text x="41.19" y="54.2" transform="rotate(-90 41.19 54.2)" text-anchor="middle" font-family="sans-serif" font-size="1.15" fill="#fff">SCL</text>
+    <text x="43.73" y="54.2" transform="rotate(-90 43.73 54.2)" text-anchor="middle" font-family="sans-serif" font-size="1.15" fill="#fff">SDA</text>
+    <text x="46.27" y="54.2" transform="rotate(-90 46.27 54.2)" text-anchor="middle" font-family="sans-serif" font-size="1.15" fill="#fff">XDA</text>
+    <text x="48.81" y="54.2" transform="rotate(-90 48.81 54.2)" text-anchor="middle" font-family="sans-serif" font-size="1.15" fill="#fff">XCL</text>
+    <text x="51.35" y="54.2" transform="rotate(-90 51.35 54.2)" text-anchor="middle" font-family="sans-serif" font-size="1.15" fill="#fff">AD0</text>
+    <text x="53.89" y="54.2" transform="rotate(-90 53.89 54.2)" text-anchor="middle" font-family="sans-serif" font-size="1.15" fill="#fff">INT</text>
+    <circle id="connector0pin" cx="36.11" cy="57" r="0.82" fill="#282d32" stroke="#b09b62" stroke-width="0.28"/><rect id="connector0terminal" x="36.06" y="56.95" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector1pin" cx="38.65" cy="57" r="0.82" fill="#282d32" stroke="#b09b62" stroke-width="0.28"/><rect id="connector1terminal" x="38.6" y="56.95" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector2pin" cx="41.19" cy="57" r="0.82" fill="#282d32" stroke="#b09b62" stroke-width="0.28"/><rect id="connector2terminal" x="41.14" y="56.95" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector3pin" cx="43.73" cy="57" r="0.82" fill="#282d32" stroke="#b09b62" stroke-width="0.28"/><rect id="connector3terminal" x="43.68" y="56.95" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector4pin" cx="46.27" cy="57" r="0.82" fill="#282d32" stroke="#b09b62" stroke-width="0.28"/><rect id="connector4terminal" x="46.22" y="56.95" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector5pin" cx="48.81" cy="57" r="0.82" fill="#282d32" stroke="#b09b62" stroke-width="0.28"/><rect id="connector5terminal" x="48.76" y="56.95" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector6pin" cx="51.35" cy="57" r="0.82" fill="#282d32" stroke="#b09b62" stroke-width="0.28"/><rect id="connector6terminal" x="51.3" y="56.95" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector7pin" cx="53.89" cy="57" r="0.82" fill="#282d32" stroke="#b09b62" stroke-width="0.28"/><rect id="connector7terminal" x="53.84" y="56.95" width="0.1" height="0.1" fill="none" stroke="none"/>
+  </g>
+</svg>

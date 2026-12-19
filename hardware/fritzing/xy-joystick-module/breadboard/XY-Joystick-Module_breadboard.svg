@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny" width="3.54331in" height="2.95276in" viewBox="0 0 90 75">
+  <g id="breadboard">
+    <rect x="32" y="11" width="26" height="45" rx="1.5" fill="#1d7049" stroke="#10472e" stroke-width="0.65"/>
+    <rect x="34" y="13" width="22" height="41" rx="0.8" fill="none" stroke="#76a982" stroke-width="0.4"/>
+    <circle cx="45" cy="31" r="12" fill="#202626" stroke="#a9adaa" stroke-width="0.6"/>
+    <circle cx="45" cy="31" r="7.5" fill="#3c4445" stroke="#747c7d" stroke-width="0.45"/>
+    <path d="M45 31 L51 22" stroke="#c6c8c6" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="52" cy="20.5" r="4.3" fill="#343a3b" stroke="#a5a9a7" stroke-width="0.5"/>
+    <rect x="37.5" y="44" width="15" height="5" rx="0.8" fill="#151a1a" stroke="#77807d" stroke-width="0.4"/>
+    <text x="45" y="18" text-anchor="middle" font-family="sans-serif" font-size="2" fill="#f3f5ed">XY ANALOG</text>
+    <text x="45" y="52" text-anchor="middle" font-family="sans-serif" font-size="1.8" fill="#f3f5ed">SW PUSH</text>
+    <rect x="38.7" y="56" width="12.6" height="5.5" rx="0.3" fill="#252a29" stroke="#141716" stroke-width="0.35"/>
+    <text x="40.08" y="54.8" transform="rotate(-90 40.08 54.8)" text-anchor="middle" font-family="sans-serif" font-size="1.25" fill="#f3f5ed">GND</text>
+    <text x="42.62" y="54.8" transform="rotate(-90 42.62 54.8)" text-anchor="middle" font-family="sans-serif" font-size="1.25" fill="#f3f5ed">+5V</text>
+    <text x="45.16" y="54.8" transform="rotate(-90 45.16 54.8)" text-anchor="middle" font-family="sans-serif" font-size="1.25" fill="#f3f5ed">VRx</text>
+    <text x="47.7" y="54.8" transform="rotate(-90 47.7 54.8)" text-anchor="middle" font-family="sans-serif" font-size="1.25" fill="#f3f5ed">VRy</text>
+    <text x="50.24" y="54.8" transform="rotate(-90 50.24 54.8)" text-anchor="middle" font-family="sans-serif" font-size="1.25" fill="#f3f5ed">SW</text>
+    <circle id="connector0pin" cx="40.08" cy="58.7" r="0.82" fill="#272b2a" stroke="#b09b62" stroke-width="0.28"/><rect id="connector0terminal" x="40.03" y="58.65" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector1pin" cx="42.62" cy="58.7" r="0.82" fill="#272b2a" stroke="#b09b62" stroke-width="0.28"/><rect id="connector1terminal" x="42.57" y="58.65" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector2pin" cx="45.16" cy="58.7" r="0.82" fill="#272b2a" stroke="#b09b62" stroke-width="0.28"/><rect id="connector2terminal" x="45.11" y="58.65" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector3pin" cx="47.7" cy="58.7" r="0.82" fill="#272b2a" stroke="#b09b62" stroke-width="0.28"/><rect id="connector3terminal" x="47.65" y="58.65" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector4pin" cx="50.24" cy="58.7" r="0.82" fill="#272b2a" stroke="#b09b62" stroke-width="0.28"/><rect id="connector4terminal" x="50.19" y="58.65" width="0.1" height="0.1" fill="none" stroke="none"/>
+  </g>
+</svg>

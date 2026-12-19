@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny" width="3.74in" height="2.84in" viewBox="0 0 95 72">
+  <g id="breadboard">
+    <rect x="8" y="8" width="68.85" height="53.34" rx="2" fill="#087984" stroke="#07575e" stroke-width="0.55"/>
+    <rect x="25.5" y="8.2" width="48" height="5.2" rx="0.4" fill="#1d2525" stroke="#41494a" stroke-width="0.25"/>
+    <rect x="34" y="56.2" width="20" height="5" rx="0.4" fill="#1d2525" stroke="#41494a" stroke-width="0.25"/>
+    <rect x="57.5" y="56.2" width="16.5" height="5" rx="0.4" fill="#1d2525" stroke="#41494a" stroke-width="0.25"/>
+    <rect x="7.5" y="27.5" width="12" height="12" rx="1.2" fill="#b9c0c2" stroke="#5d6668" stroke-width="0.6"/>
+    <rect x="8" y="43" width="13.5" height="8" rx="1" fill="#3e4142" stroke="#252728" stroke-width="0.5"/>
+    <rect x="10.8" y="44.7" width="9" height="4.6" rx="0.4" fill="#121414"/>
+    <circle cx="23" cy="12.2" r="2.3" fill="#e1e4e4" stroke="#899194" stroke-width="0.45"/>
+    <circle cx="23" cy="57.1" r="2.3" fill="#e1e4e4" stroke="#899194" stroke-width="0.45"/>
+    <circle cx="72.5" cy="25" r="2.2" fill="#e1e4e4" stroke="#899194" stroke-width="0.45"/>
+    <circle cx="72.5" cy="53.5" r="2.2" fill="#e1e4e4" stroke="#899194" stroke-width="0.45"/>
+    <rect x="22" y="18" width="4.3" height="4.3" rx="1" fill="#a5abad" stroke="#555" stroke-width="0.35"/>
+    <circle cx="24.15" cy="20.15" r="1.2" fill="#d74848" stroke="#702525" stroke-width="0.3"/>
+    <rect x="37" y="26" width="16" height="16" rx="1" fill="#282b2d" stroke="#a8a277" stroke-width="0.45"/>
+    <text x="45" y="33" text-anchor="middle" font-family="sans-serif" font-size="2.5" fill="#e9e6d5">RENESAS</text>
+    <text x="45" y="37" text-anchor="middle" font-family="sans-serif" font-size="2.3" fill="#e9e6d5">RA4M1</text>
+    <rect x="63.5" y="27.5" width="2.54" height="7.62" rx="0.2" fill="#232726" stroke="#a8a277" stroke-width="0.35"/>
+    <text x="64.8" y="36.5" text-anchor="middle" font-family="sans-serif" font-size="1.6" fill="#fff">ICSP</text>
+    <text x="45" y="48" text-anchor="middle" font-family="sans-serif" font-size="3" font-weight="bold" fill="#e7eeee">UNO R4 MINIMA</text>
+    <text x="45" y="52" text-anchor="middle" font-family="sans-serif" font-size="1.8" fill="#d2e0e0">5 V LOGIC - NO WI-FI</text>
+    <text x="73" y="15.5" text-anchor="end" font-family="sans-serif" font-size="1.6" fill="#e7eeee">DIGITAL</text>
+    <text x="45" y="55.3" text-anchor="middle" font-family="sans-serif" font-size="1.6" fill="#e7eeee">POWER</text>
+    <text x="65.8" y="55.3" text-anchor="middle" font-family="sans-serif" font-size="1.6" fill="#e7eeee">ANALOG</text>
+    <circle id="connector0pin" cx="71.5" cy="10.54" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector0terminal" x="71.45" y="10.49" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector1pin" cx="68.96" cy="10.54" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector1terminal" x="68.91" y="10.49" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector2pin" cx="66.42" cy="10.54" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector2terminal" x="66.37" y="10.49" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector3pin" cx="63.88" cy="10.54" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector3terminal" x="63.83" y="10.49" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector4pin" cx="61.34" cy="10.54" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector4terminal" x="61.29" y="10.49" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector5pin" cx="58.8" cy="10.54" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector5terminal" x="58.75" y="10.49" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector6pin" cx="56.26" cy="10.54" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector6terminal" x="56.21" y="10.49" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector7pin" cx="53.72" cy="10.54" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector7terminal" x="53.67" y="10.49" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector8pin" cx="49.67" cy="10.54" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector8terminal" x="49.62" y="10.49" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector9pin" cx="47.12" cy="10.54" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector9terminal" x="47.07" y="10.49" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector10pin" cx="44.58" cy="10.54" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector10terminal" x="44.53" y="10.49" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector11pin" cx="42.04" cy="10.54" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector11terminal" x="41.99" y="10.49" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector12pin" cx="39.5" cy="10.54" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector12terminal" x="39.45" y="10.49" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector13pin" cx="36.96" cy="10.54" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector13terminal" x="36.91" y="10.49" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector14pin" cx="29.34" cy="10.54" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector14terminal" x="29.29" y="10.49" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector15pin" cx="26.8" cy="10.54" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector15terminal" x="26.75" y="10.49" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector16pin" cx="32.04" cy="10.54" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector16terminal" x="31.99" y="10.49" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector17pin" cx="34.58" cy="10.54" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector17terminal" x="34.53" y="10.49" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector18pin" cx="35.95" cy="58.8" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector18terminal" x="35.9" y="58.75" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector19pin" cx="38.49" cy="58.8" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector19terminal" x="38.44" y="58.75" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector20pin" cx="41.03" cy="58.8" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector20terminal" x="40.98" y="58.75" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector21pin" cx="43.57" cy="58.8" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector21terminal" x="43.52" y="58.75" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector22pin" cx="46.11" cy="58.8" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector22terminal" x="46.06" y="58.75" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector23pin" cx="48.65" cy="58.8" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector23terminal" x="48.6" y="58.75" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector24pin" cx="51.19" cy="58.8" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector24terminal" x="51.14" y="58.75" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector25pin" cx="53.72" cy="58.8" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector25terminal" x="53.67" y="58.75" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector26pin" cx="58.8" cy="58.8" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector26terminal" x="58.75" y="58.75" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector27pin" cx="61.34" cy="58.8" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector27terminal" x="61.29" y="58.75" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector28pin" cx="63.88" cy="58.8" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector28terminal" x="63.83" y="58.75" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector29pin" cx="66.42" cy="58.8" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector29terminal" x="66.37" y="58.75" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector30pin" cx="68.96" cy="58.8" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector30terminal" x="68.91" y="58.75" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector31pin" cx="71.5" cy="58.8" r="1.02" fill="#242929" stroke="#b5a77d" stroke-width="0.3"/><rect id="connector31terminal" x="71.45" y="58.75" width="0.1" height="0.1" fill="none" stroke="none"/>
+  </g>
+</svg>

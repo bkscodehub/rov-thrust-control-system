@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny" width="1in" height="0.58in" viewBox="0 0 100 58">
+  <g id="icon">
+    <rect x="7" y="6" width="86" height="46" rx="8" fill="#25292c" stroke="#111" stroke-width="2"/>
+    <rect x="17" y="13" width="65" height="31" rx="4" fill="#9e2931" stroke="#e0b0a7" stroke-width="1"/>
+    <text x="49.5" y="27" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="bold" fill="#fff">3S LiPo</text>
+    <text x="49.5" y="37" text-anchor="middle" font-family="sans-serif" font-size="6" fill="#fff">11.1 V - 1000 mAh</text>
+  </g>
+</svg>

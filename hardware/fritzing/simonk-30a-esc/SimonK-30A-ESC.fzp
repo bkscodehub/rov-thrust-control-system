@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module moduleId="f17da37b44b74c8d89dd14c50e6a5a2c" fritzingVersion="0.9.3b">
+  <version>1</version>
+  <title>SimonK 30A BLDC ESC</title>
+  <label>ESC</label>
+  <date>2026-12-19</date>
+  <author>bkscodehub</author>
+  <url>https://www.indianhobbycenter.com/products/simonk-30a-bldc-esc-electronic-speed-controller-with-xt60-connectors</url>
+  <description>Generic visual part for the SimonK 30A ESC shown in the project. Includes XT60 battery input, 3-wire control lead, and three BLDC phase leads. Enclosure dimensions: 45 x 25 x 9 mm. The PCB view is only a keepout outline; no electrical footprint is included.</description>
+  <tags>
+    <tag>ESC</tag>
+    <tag>SimonK</tag>
+    <tag>30A</tag>
+    <tag>BLDC</tag>
+    <tag>ROV</tag>
+    <tag>Fritzing user</tag>
+  </tags>
+  <properties>
+    <property name="family">Electronic Speed Controller</property>
+    <property name="type">SimonK 30A BLDC ESC</property>
+    <property name="Dimensions">45 x 25 x 9 mm</property>
+    <property name="Battery connector">XT60 male</property>
+    <property name="Control lead">Red +5V, orange signal, brown GND</property>
+    <property name="Motor outputs">3-phase BLDC</property>
+  </properties>
+  <views>
+    <iconView>
+      <layers image="icon/SimonK-30A-ESC_icon.svg">
+        <layer layerId="icon"/>
+      </layers>
+    </iconView>
+    <breadboardView>
+      <layers image="breadboard/SimonK-30A-ESC_breadboard.svg">
+        <layer layerId="breadboard"/>
+      </layers>
+    </breadboardView>
+    <schematicView>
+      <layers image="schematic/SimonK-30A-ESC_schematic.svg">
+        <layer layerId="schematic"/>
+      </layers>
+    </schematicView>
+    <pcbView>
+      <layers image="pcb/SimonK-30A-ESC_pcb.svg">
+        <layer layerId="copper0"/>
+        <layer layerId="copper1"/>
+        <layer layerId="silkscreen"/>
+        <layer layerId="outline"/>
+        <layer layerId="keepout"/>
+      </layers>
+    </pcbView>
+  </views>
+  <connectors>
+    <connector id="connector0" name="Battery +" type="male">
+      <description>Battery positive, red wire to XT60 male plug</description>
+      <views>
+        <breadboardView><p svgId="connector0pin" layer="breadboard" terminalId="connector0terminal"/></breadboardView>
+        <schematicView><p svgId="connector0pin" layer="schematic" terminalId="connector0terminal"/></schematicView>
+      </views>
+    </connector>
+    <connector id="connector1" name="Battery -" type="male">
+      <description>Battery negative, black wire to XT60 male plug</description>
+      <views>
+        <breadboardView><p svgId="connector1pin" layer="breadboard" terminalId="connector1terminal"/></breadboardView>
+        <schematicView><p svgId="connector1pin" layer="schematic" terminalId="connector1terminal"/></schematicView>
+      </views>
+    </connector>
+    <connector id="connector2" name="+5V" type="female">
+      <description>Red center wire in the 3-wire control plug; verify BEC capability before powering external loads</description>
+      <views>
+        <breadboardView><p svgId="connector2pin" layer="breadboard" terminalId="connector2terminal"/></breadboardView>
+        <schematicView><p svgId="connector2pin" layer="schematic" terminalId="connector2terminal"/></schematicView>
+      </views>
+    </connector>
+    <connector id="connector3" name="Signal" type="female">
+      <description>Orange PWM control signal wire</description>
+      <views>
+        <breadboardView><p svgId="connector3pin" layer="breadboard" terminalId="connector3terminal"/></breadboardView>
+        <schematicView><p svgId="connector3pin" layer="schematic" terminalId="connector3terminal"/></schematicView>
+      </views>
+    </connector>
+    <connector id="connector4" name="Control GND" type="female">
+      <description>Brown ground wire in the 3-wire control plug</description>
+      <views>
+        <breadboardView><p svgId="connector4pin" layer="breadboard" terminalId="connector4terminal"/></breadboardView>
+        <schematicView><p svgId="connector4pin" layer="schematic" terminalId="connector4terminal"/></schematicView>
+      </views>
+    </connector>
+    <connector id="connector5" name="Motor phase A" type="male">
+      <description>One of three blue BLDC phase wires; phase order is not specified</description>
+      <views>
+        <breadboardView><p svgId="connector5pin" layer="breadboard" terminalId="connector5terminal"/></breadboardView>
+        <schematicView><p svgId="connector5pin" layer="schematic" terminalId="connector5terminal"/></schematicView>
+      </views>
+    </connector>
+    <connector id="connector6" name="Motor phase B" type="male">
+      <description>One of three blue BLDC phase wires; phase order is not specified</description>
+      <views>
+        <breadboardView><p svgId="connector6pin" layer="breadboard" terminalId="connector6terminal"/></breadboardView>
+        <schematicView><p svgId="connector6pin" layer="schematic" terminalId="connector6terminal"/></schematicView>
+      </views>
+    </connector>
+    <connector id="connector7" name="Motor phase C" type="male">
+      <description>One of three blue BLDC phase wires; phase order is not specified</description>
+      <views>
+        <breadboardView><p svgId="connector7pin" layer="breadboard" terminalId="connector7terminal"/></breadboardView>
+        <schematicView><p svgId="connector7pin" layer="schematic" terminalId="connector7terminal"/></schematicView>
+      </views>
+    </connector>
+  </connectors>
+</module>
