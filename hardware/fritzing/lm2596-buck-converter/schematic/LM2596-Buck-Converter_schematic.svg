@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny" width="4.92126in" height="2.75591in" viewBox="0 0 125 70">
+  <g id="schematic">
+    <rect x="34" y="13" width="57" height="42" rx="2" fill="#eef7f0" stroke="#35563e" stroke-width="0.5"/>
+    <text x="62.5" y="26" text-anchor="middle" font-family="sans-serif" font-size="4.2" font-weight="bold" fill="#1e3e28">LM2596</text>
+    <text x="62.5" y="33" text-anchor="middle" font-family="sans-serif" font-size="3.2" fill="#35563e">Adjustable buck converter</text>
+    <text x="62.5" y="40" text-anchor="middle" font-family="sans-serif" font-size="2.8" fill="#35563e">Non-isolated step-down</text>
+    <text x="62.5" y="47" text-anchor="middle" font-family="sans-serif" font-size="2.8" fill="#35563e">V-ADJ</text>
+    <line x1="0" y1="25" x2="34" y2="25" stroke="#c62828" stroke-width="0.55"/>
+    <line x1="0" y1="45" x2="34" y2="45" stroke="#222" stroke-width="0.55"/>
+    <line x1="91" y1="25" x2="125" y2="25" stroke="#c62828" stroke-width="0.55"/>
+    <line x1="91" y1="45" x2="125" y2="45" stroke="#222" stroke-width="0.55"/>
+    <text x="2" y="23" font-family="sans-serif" font-size="3" fill="#222">IN+</text>
+    <text x="2" y="43" font-family="sans-serif" font-size="3" fill="#222">IN-</text>
+    <text x="93" y="23" font-family="sans-serif" font-size="3" fill="#222">OUT+</text>
+    <text x="93" y="43" font-family="sans-serif" font-size="3" fill="#222">OUT-</text>
+    <text x="62.5" y="64" text-anchor="middle" font-family="sans-serif" font-size="2.5" fill="#555">IN- and OUT- are common; set and measure output before use.</text>
+    <rect id="connector0terminal" x="0" y="24.95" width="0.1" height="0.1" fill="none" stroke="none"/><line id="connector0pin" x1="0" y1="25" x2="34" y2="25" stroke="none" stroke-width="0.1"/>
+    <rect id="connector1terminal" x="0" y="44.95" width="0.1" height="0.1" fill="none" stroke="none"/><line id="connector1pin" x1="0" y1="45" x2="34" y2="45" stroke="none" stroke-width="0.1"/>
+    <rect id="connector2terminal" x="124.95" y="24.95" width="0.1" height="0.1" fill="none" stroke="none"/><line id="connector2pin" x1="91" y1="25" x2="125" y2="25" stroke="none" stroke-width="0.1"/>
+    <rect id="connector3terminal" x="124.95" y="44.95" width="0.1" height="0.1" fill="none" stroke="none"/><line id="connector3pin" x1="91" y1="45" x2="125" y2="45" stroke="none" stroke-width="0.1"/>
+  </g>
+</svg>

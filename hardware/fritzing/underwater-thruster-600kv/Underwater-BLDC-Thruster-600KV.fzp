@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module moduleId="27ae142c5b7948a9a9fbd6e658d74c10" fritzingVersion="0.9.3b">
+  <version>1</version>
+  <title>Underwater BLDC Thruster 600KV</title>
+  <label>Thruster</label>
+  <date>2026-12-19</date>
+  <author>bkscodehub</author>
+  <url>https://www.indianhobbycenter.com/products/underwater-thruster-propeller-for-rc-ship-boat-600kv-brushless-motor-pair-cw-ccw</url>
+  <description>Diagrammatic single-unit part for the 600KV underwater BLDC thruster sold as a CW/CCW pair. Three phase leads connect to an ESC. The phase labels are generic; no exact phase order or PCB footprint is specified.</description>
+  <tags>
+    <tag>underwater thruster</tag>
+    <tag>BLDC motor</tag>
+    <tag>600KV</tag>
+    <tag>ROV</tag>
+    <tag>propeller</tag>
+    <tag>Fritzing user</tag>
+  </tags>
+  <properties>
+    <property name="family">Brushless DC Motor</property>
+    <property name="type">Underwater Thruster</property>
+    <property name="KV">600</property>
+    <property name="Dimensions">83.5 mm overall length, 50 mm duct diameter</property>
+    <property name="Sold as">CW/CCW pair; one thruster per part</property>
+    <property name="Motor connection">3-phase BLDC leads</property>
+  </properties>
+  <views>
+    <iconView>
+      <layers image="icon/Underwater-BLDC-Thruster-600KV_icon.svg">
+        <layer layerId="icon"/>
+      </layers>
+    </iconView>
+    <breadboardView>
+      <layers image="breadboard/Underwater-BLDC-Thruster-600KV_breadboard.svg">
+        <layer layerId="breadboard"/>
+      </layers>
+    </breadboardView>
+    <schematicView>
+      <layers image="schematic/Underwater-BLDC-Thruster-600KV_schematic.svg">
+        <layer layerId="schematic"/>
+      </layers>
+    </schematicView>
+    <pcbView>
+      <layers image="pcb/Underwater-BLDC-Thruster-600KV_pcb.svg">
+        <layer layerId="copper0"/>
+        <layer layerId="copper1"/>
+        <layer layerId="silkscreen"/>
+        <layer layerId="outline"/>
+        <layer layerId="keepout"/>
+      </layers>
+    </pcbView>
+  </views>
+  <connectors>
+    <connector id="connector0" name="Phase A" type="male">
+      <description>Yellow motor phase lead; phase order is generic</description>
+      <views>
+        <breadboardView><p svgId="connector0pin" layer="breadboard" terminalId="connector0terminal"/></breadboardView>
+        <schematicView><p svgId="connector0pin" layer="schematic" terminalId="connector0terminal"/></schematicView>
+      </views>
+    </connector>
+    <connector id="connector1" name="Phase B" type="male">
+      <description>Green/teal motor phase lead; phase order is generic</description>
+      <views>
+        <breadboardView><p svgId="connector1pin" layer="breadboard" terminalId="connector1terminal"/></breadboardView>
+        <schematicView><p svgId="connector1pin" layer="schematic" terminalId="connector1terminal"/></schematicView>
+      </views>
+    </connector>
+    <connector id="connector2" name="Phase C" type="male">
+      <description>Gray/blue motor phase lead; phase order is generic</description>
+      <views>
+        <breadboardView><p svgId="connector2pin" layer="breadboard" terminalId="connector2terminal"/></breadboardView>
+        <schematicView><p svgId="connector2pin" layer="schematic" terminalId="connector2terminal"/></schematicView>
+      </views>
+    </connector>
+  </connectors>
+</module>

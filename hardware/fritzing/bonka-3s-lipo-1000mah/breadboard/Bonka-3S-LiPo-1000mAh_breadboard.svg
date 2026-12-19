@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny" width="3.15in" height="2.44in" viewBox="0 0 80 62">
+  <g id="breadboard">
+    <rect x="22" y="12" width="38" height="30" rx="4" fill="#262a2d" stroke="#111416" stroke-width="0.7"/>
+    <rect x="25" y="15" width="32" height="24" rx="2.5" fill="#9e2931" stroke="#d8918b" stroke-width="0.45"/>
+    <path d="M27 18 L54 18 M27 36 L54 36" stroke="#e5b3ad" stroke-width="0.35" opacity="0.7"/>
+    <text x="41" y="24.5" text-anchor="middle" font-family="sans-serif" font-size="3.6" font-weight="bold" fill="#fff">BONKA</text>
+    <text x="41" y="29.5" text-anchor="middle" font-family="sans-serif" font-size="3.4" fill="#fff">3S LiPo</text>
+    <text x="41" y="34" text-anchor="middle" font-family="sans-serif" font-size="2.5" fill="#fff">11.1 V  |  1000 mAh  |  35C</text>
+    <path d="M22 31 C17 33, 17 42, 13 46" fill="none" stroke="#c62828" stroke-width="1.2"/>
+    <path d="M22 34 C16 37, 17 46, 13 50" fill="none" stroke="#252525" stroke-width="1.2"/>
+    <rect x="4" y="42" width="10" height="12" rx="1.5" fill="#e1c041" stroke="#705c1e" stroke-width="0.55"/>
+    <rect x="5.5" y="43.5" width="7" height="9" rx="1" fill="#f3e8b3"/>
+    <path d="M60 20 C62 20, 64 21, 67.3 22 M60 22 C62 22, 64 22, 69.84 22 M60 24 C62 24, 64 23, 72.38 22 M60 26 C62 26, 64 24, 74.92 22" fill="none" stroke="#858b8e" stroke-width="0.45"/>
+    <rect x="63.5" y="18.5" width="12" height="7" rx="0.7" fill="#eceeea" stroke="#9b9f9b" stroke-width="0.45"/>
+    <text x="69.5" y="16.5" text-anchor="middle" font-family="sans-serif" font-size="2" fill="#333">BALANCE</text>
+    <text x="67.3" y="28.5" text-anchor="middle" font-family="sans-serif" font-size="1.6" fill="#333">B-</text>
+    <text x="69.84" y="28.5" text-anchor="middle" font-family="sans-serif" font-size="1.6" fill="#333">1S</text>
+    <text x="72.38" y="28.5" text-anchor="middle" font-family="sans-serif" font-size="1.6" fill="#333">2S</text>
+    <text x="74.92" y="28.5" text-anchor="middle" font-family="sans-serif" font-size="1.6" fill="#333">3S</text>
+    <circle id="connector0pin" cx="7.5" cy="45.5" r="1.05" fill="#282828" stroke="#9a916c" stroke-width="0.3"/><rect id="connector0terminal" x="7.45" y="45.45" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector1pin" cx="7.5" cy="50.5" r="1.05" fill="#282828" stroke="#9a916c" stroke-width="0.3"/><rect id="connector1terminal" x="7.45" y="50.45" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector2pin" cx="67.3" cy="22" r="0.95" fill="#282828" stroke="#9a916c" stroke-width="0.3"/><rect id="connector2terminal" x="67.25" y="21.95" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector3pin" cx="69.84" cy="22" r="0.95" fill="#282828" stroke="#9a916c" stroke-width="0.3"/><rect id="connector3terminal" x="69.79" y="21.95" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector4pin" cx="72.38" cy="22" r="0.95" fill="#282828" stroke="#9a916c" stroke-width="0.3"/><rect id="connector4terminal" x="72.33" y="21.95" width="0.1" height="0.1" fill="none" stroke="none"/>
+    <circle id="connector5pin" cx="74.92" cy="22" r="0.95" fill="#282828" stroke="#9a916c" stroke-width="0.3"/><rect id="connector5terminal" x="74.87" y="21.95" width="0.1" height="0.1" fill="none" stroke="none"/>
+  </g>
+</svg>

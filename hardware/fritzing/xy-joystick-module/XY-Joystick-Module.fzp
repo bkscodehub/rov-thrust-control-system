@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module moduleId="da9489e52e544bd4a8f3e8f719be16d1" fritzingVersion="0.9.3b">
+  <version>1</version>
+  <title>Dual Axis XY Joystick Module</title>
+  <label>XY Joystick</label>
+  <author>bkscodehub</author>
+  <url>https://quartzcomponents.com/products/dual-axis-xy-joystick-module</url>
+  <description>Diagrammatic dual-axis joystick breakout with X/Y analog outputs and a momentary push switch. Product-page dimensions and exact header details were not verified. PCB view is a keepout outline only.</description>
+  <tags>
+    <tag>Joystick</tag>
+    <tag>XY</tag>
+    <tag>Analog input</tag>
+    <tag>Fritzing user</tag>
+  </tags>
+  <properties>
+    <property name="family">Input device</property>
+    <property name="type">Dual-axis XY joystick module</property>
+    <property name="Connections">GND, +5V, VRx, VRy, SW</property>
+    <property name="Switch">Momentary, active low to GND</property>
+  </properties>
+  <views>
+    <iconView>
+      <layers image="icon/XY-Joystick-Module_icon.svg">
+        <layer layerId="icon"/>
+      </layers>
+    </iconView>
+    <breadboardView>
+      <layers image="breadboard/XY-Joystick-Module_breadboard.svg">
+        <layer layerId="breadboard"/>
+      </layers>
+    </breadboardView>
+    <schematicView>
+      <layers image="schematic/XY-Joystick-Module_schematic.svg">
+        <layer layerId="schematic"/>
+      </layers>
+    </schematicView>
+    <pcbView>
+      <layers image="pcb/XY-Joystick-Module_pcb.svg">
+        <layer layerId="copper0"/>
+        <layer layerId="copper1"/>
+        <layer layerId="silkscreen"/>
+        <layer layerId="outline"/>
+        <layer layerId="keepout"/>
+      </layers>
+    </pcbView>
+  </views>
+  <connectors>
+    <connector id="connector0" name="GND" type="male"><description>Ground reference for the joystick potentiometers and switch</description><views><breadboardView><p svgId="connector0pin" layer="breadboard" terminalId="connector0terminal"/></breadboardView><schematicView><p svgId="connector1pin" layer="schematic" terminalId="connector1terminal"/></schematicView></views></connector>
+    <connector id="connector1" name="+5V" type="male"><description>Joystick module supply</description><views><breadboardView><p svgId="connector1pin" layer="breadboard" terminalId="connector1terminal"/></breadboardView><schematicView><p svgId="connector0pin" layer="schematic" terminalId="connector0terminal"/></schematicView></views></connector>
+    <connector id="connector2" name="VRx" type="male"><description>X-axis analog wiper output</description><views><breadboardView><p svgId="connector2pin" layer="breadboard" terminalId="connector2terminal"/></breadboardView><schematicView><p svgId="connector2pin" layer="schematic" terminalId="connector2terminal"/></schematicView></views></connector>
+    <connector id="connector3" name="VRy" type="male"><description>Y-axis analog wiper output</description><views><breadboardView><p svgId="connector3pin" layer="breadboard" terminalId="connector3terminal"/></breadboardView><schematicView><p svgId="connector3pin" layer="schematic" terminalId="connector3terminal"/></schematicView></views></connector>
+    <connector id="connector4" name="SW" type="male"><description>Momentary switch output; pulled to GND when pressed</description><views><breadboardView><p svgId="connector4pin" layer="breadboard" terminalId="connector4terminal"/></breadboardView><schematicView><p svgId="connector4pin" layer="schematic" terminalId="connector4terminal"/></schematicView></views></connector>
+  </connectors>
+</module>

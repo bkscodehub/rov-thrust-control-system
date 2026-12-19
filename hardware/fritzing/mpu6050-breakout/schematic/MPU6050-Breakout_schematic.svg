@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny" width="5.11811in" height="3.34646in" viewBox="0 0 130 85">
+  <g id="schematic">
+    <rect x="30" y="10" width="70" height="68" rx="2" fill="#eef4fb" stroke="#34547b" stroke-width="0.5"/>
+    <text x="65" y="26" text-anchor="middle" font-family="sans-serif" font-size="4.3" font-weight="bold" fill="#1f3a5f">MPU6050</text>
+    <text x="65" y="33" text-anchor="middle" font-family="sans-serif" font-size="3.1" fill="#34547b">3-axis accelerometer</text>
+    <text x="65" y="39" text-anchor="middle" font-family="sans-serif" font-size="3.1" fill="#34547b">3-axis gyroscope</text>
+    <text x="65" y="46" text-anchor="middle" font-family="sans-serif" font-size="2.8" fill="#34547b">Host I2C: SDA / SCL</text>
+    <text x="65" y="53" text-anchor="middle" font-family="sans-serif" font-size="2.5" fill="#34547b">Auxiliary I2C: XDA / XCL</text>
+    <line x1="0" y1="18" x2="30" y2="18" stroke="#c62828" stroke-width="0.5"/>
+    <line x1="0" y1="27" x2="30" y2="27" stroke="#222" stroke-width="0.5"/>
+    <line x1="0" y1="36" x2="30" y2="36" stroke="#555" stroke-width="0.5"/>
+    <line x1="0" y1="45" x2="30" y2="45" stroke="#555" stroke-width="0.5"/>
+    <line x1="0" y1="54" x2="30" y2="54" stroke="#777" stroke-width="0.5"/>
+    <line x1="0" y1="63" x2="30" y2="63" stroke="#777" stroke-width="0.5"/>
+    <line x1="100" y1="36" x2="130" y2="36" stroke="#777" stroke-width="0.5"/>
+    <line x1="100" y1="54" x2="130" y2="54" stroke="#777" stroke-width="0.5"/>
+    <text x="32" y="17" font-family="sans-serif" font-size="2.7" fill="#222">VCC</text>
+    <text x="32" y="26" font-family="sans-serif" font-size="2.7" fill="#222">GND</text>
+    <text x="32" y="35" font-family="sans-serif" font-size="2.7" fill="#222">SCL</text>
+    <text x="32" y="44" font-family="sans-serif" font-size="2.7" fill="#222">SDA</text>
+    <text x="32" y="53" font-family="sans-serif" font-size="2.7" fill="#222">XDA</text>
+    <text x="32" y="62" font-family="sans-serif" font-size="2.7" fill="#222">XCL</text>
+    <text x="98" y="35" text-anchor="end" font-family="sans-serif" font-size="2.7" fill="#222">AD0</text>
+    <text x="98" y="53" text-anchor="end" font-family="sans-serif" font-size="2.7" fill="#222">INT</text>
+    <text x="65" y="71" text-anchor="middle" font-family="sans-serif" font-size="2.2" fill="#555">Check breakout voltage compatibility before connecting to a 5V host</text>
+    <rect id="connector0terminal" x="0" y="17.95" width="0.1" height="0.1" fill="none" stroke="none"/><line id="connector0pin" x1="0" y1="18" x2="30" y2="18" stroke="none" stroke-width="0.1"/>
+    <rect id="connector1terminal" x="0" y="26.95" width="0.1" height="0.1" fill="none" stroke="none"/><line id="connector1pin" x1="0" y1="27" x2="30" y2="27" stroke="none" stroke-width="0.1"/>
+    <rect id="connector2terminal" x="0" y="35.95" width="0.1" height="0.1" fill="none" stroke="none"/><line id="connector2pin" x1="0" y1="36" x2="30" y2="36" stroke="none" stroke-width="0.1"/>
+    <rect id="connector3terminal" x="0" y="44.95" width="0.1" height="0.1" fill="none" stroke="none"/><line id="connector3pin" x1="0" y1="45" x2="30" y2="45" stroke="none" stroke-width="0.1"/>
+    <rect id="connector4terminal" x="0" y="53.95" width="0.1" height="0.1" fill="none" stroke="none"/><line id="connector4pin" x1="0" y1="54" x2="30" y2="54" stroke="none" stroke-width="0.1"/>
+    <rect id="connector5terminal" x="0" y="62.95" width="0.1" height="0.1" fill="none" stroke="none"/><line id="connector5pin" x1="0" y1="63" x2="30" y2="63" stroke="none" stroke-width="0.1"/>
+    <rect id="connector6terminal" x="129.95" y="35.95" width="0.1" height="0.1" fill="none" stroke="none"/><line id="connector6pin" x1="100" y1="36" x2="130" y2="36" stroke="none" stroke-width="0.1"/>
+    <rect id="connector7terminal" x="129.95" y="53.95" width="0.1" height="0.1" fill="none" stroke="none"/><line id="connector7pin" x1="100" y1="54" x2="130" y2="54" stroke="none" stroke-width="0.1"/>
+  </g>
+</svg>

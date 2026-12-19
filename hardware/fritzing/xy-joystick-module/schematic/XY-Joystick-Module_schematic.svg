@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny" width="4.92126in" height="3.38583in" viewBox="0 0 125 86">
+  <g id="schematic">
+    <rect x="28" y="12" width="68" height="62" rx="2" fill="#eef7f0" stroke="#35563e" stroke-width="0.5"/>
+    <text x="62" y="23" text-anchor="middle" font-family="sans-serif" font-size="4" font-weight="bold" fill="#1e3e28">XY Joystick</text>
+    <text x="62" y="29" text-anchor="middle" font-family="sans-serif" font-size="2.7" fill="#35563e">Dual potentiometer + push switch</text>
+    <line x1="0" y1="35" x2="28" y2="35" stroke="#c62828" stroke-width="0.5"/>
+    <line x1="0" y1="65" x2="28" y2="65" stroke="#222" stroke-width="0.5"/>
+    <line x1="96" y1="35" x2="125" y2="35" stroke="#555" stroke-width="0.5"/>
+    <line x1="96" y1="52" x2="125" y2="52" stroke="#555" stroke-width="0.5"/>
+    <line x1="96" y1="68" x2="125" y2="68" stroke="#555" stroke-width="0.5"/>
+    <text x="2" y="33" font-family="sans-serif" font-size="3" fill="#222">+5V</text>
+    <text x="2" y="63" font-family="sans-serif" font-size="3" fill="#222">GND</text>
+    <text x="98" y="33" font-family="sans-serif" font-size="3" fill="#222">VRx</text>
+    <text x="98" y="50" font-family="sans-serif" font-size="3" fill="#222">VRy</text>
+    <text x="98" y="66" font-family="sans-serif" font-size="3" fill="#222">SW (active low)</text>
+    <path d="M39 35 V40 L37 42 L41 44 L37 46 L41 48 L37 50 L41 52 L39 54 V65 M39 35 H55 M39 65 H55" fill="none" stroke="#333" stroke-width="0.45"/>
+    <path d="M55 35 V40 L53 42 L57 44 L53 46 L57 48 L53 50 L57 52 L55 54 V65 M55 35 H70 M55 65 H70" fill="none" stroke="#333" stroke-width="0.45"/>
+    <path d="M48 38 L48 45 M48 45 L96 35 M64 48 L64 55 M64 55 L96 52" fill="none" stroke="#555" stroke-width="0.45"/>
+    <circle cx="48" cy="45" r="0.8" fill="#fff" stroke="#333" stroke-width="0.4"/>
+    <circle cx="64" cy="55" r="0.8" fill="#fff" stroke="#333" stroke-width="0.4"/>
+    <text x="46" y="60" font-family="sans-serif" font-size="2.2" fill="#555">X</text>
+    <text x="62" y="60" font-family="sans-serif" font-size="2.2" fill="#555">Y</text>
+    <path d="M70 65 H76 M84 65 L88 68 H96" fill="none" stroke="#333" stroke-width="0.45"/>
+    <path d="M76 65 L81 61" fill="none" stroke="#333" stroke-width="0.45"/>
+    <circle cx="76" cy="65" r="0.65" fill="#333"/>
+    <circle cx="84" cy="65" r="0.65" fill="#333"/>
+    <text x="62" y="72" text-anchor="middle" font-family="sans-serif" font-size="2.2" fill="#555">Button closes SW to GND when pressed</text>
+    <rect id="connector0terminal" x="0" y="34.95" width="0.1" height="0.1" fill="none" stroke="none"/><line id="connector0pin" x1="0" y1="35" x2="28" y2="35" stroke="none" stroke-width="0.1"/>
+    <rect id="connector1terminal" x="0" y="64.95" width="0.1" height="0.1" fill="none" stroke="none"/><line id="connector1pin" x1="0" y1="65" x2="28" y2="65" stroke="none" stroke-width="0.1"/>
+    <rect id="connector2terminal" x="124.95" y="34.95" width="0.1" height="0.1" fill="none" stroke="none"/><line id="connector2pin" x1="96" y1="35" x2="125" y2="35" stroke="none" stroke-width="0.1"/>
+    <rect id="connector3terminal" x="124.95" y="51.95" width="0.1" height="0.1" fill="none" stroke="none"/><line id="connector3pin" x1="96" y1="52" x2="125" y2="52" stroke="none" stroke-width="0.1"/>
+    <rect id="connector4terminal" x="124.95" y="67.95" width="0.1" height="0.1" fill="none" stroke="none"/><line id="connector4pin" x1="96" y1="68" x2="125" y2="68" stroke="none" stroke-width="0.1"/>
+  </g>
+</svg>

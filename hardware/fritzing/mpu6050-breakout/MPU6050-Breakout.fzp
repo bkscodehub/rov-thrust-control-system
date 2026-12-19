@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module moduleId="ef82b4ef19914b36a146fd4fd1b3d217" fritzingVersion="0.9.3b">
+  <version>1</version>
+  <title>MPU6050 Gyroscope Accelerometer Breakout</title>
+  <label>MPU6050</label>
+  <author>bkscodehub</author>
+  <url>https://quartzcomponents.com/products/mpu6050-gyroscope-accelerometer-sensor</url>
+  <description>Diagrammatic MPU6050 breakout with standard eight-pin GY-521-style header. Exact board revision, dimensions, and onboard voltage conditioning were not verified. PCB view is a keepout outline only.</description>
+  <tags>
+    <tag>MPU6050</tag>
+    <tag>Accelerometer</tag>
+    <tag>Gyroscope</tag>
+    <tag>I2C</tag>
+    <tag>Fritzing user</tag>
+  </tags>
+  <properties>
+    <property name="family">IMU sensor</property>
+    <property name="type">MPU6050 accelerometer and gyroscope breakout</property>
+    <property name="Interface">I2C</property>
+    <property name="Connections">VCC, GND, SCL, SDA, XDA, XCL, AD0, INT</property>
+    <property name="PCB view">Keepout outline only; no fabricated footprint</property>
+  </properties>
+  <views>
+    <iconView>
+      <layers image="icon/MPU6050-Breakout_icon.svg">
+        <layer layerId="icon"/>
+      </layers>
+    </iconView>
+    <breadboardView>
+      <layers image="breadboard/MPU6050-Breakout_breadboard.svg">
+        <layer layerId="breadboard"/>
+      </layers>
+    </breadboardView>
+    <schematicView>
+      <layers image="schematic/MPU6050-Breakout_schematic.svg">
+        <layer layerId="schematic"/>
+      </layers>
+    </schematicView>
+    <pcbView>
+      <layers image="pcb/MPU6050-Breakout_pcb.svg">
+        <layer layerId="copper0"/>
+        <layer layerId="copper1"/>
+        <layer layerId="silkscreen"/>
+        <layer layerId="outline"/>
+        <layer layerId="keepout"/>
+      </layers>
+    </pcbView>
+  </views>
+  <connectors>
+    <connector id="connector0" name="VCC" type="male"><description>Breakout supply input; check this board revision's voltage requirements</description><views><breadboardView><p svgId="connector0pin" layer="breadboard" terminalId="connector0terminal"/></breadboardView><schematicView><p svgId="connector0pin" layer="schematic" terminalId="connector0terminal"/></schematicView></views></connector>
+    <connector id="connector1" name="GND" type="male"><description>Ground</description><views><breadboardView><p svgId="connector1pin" layer="breadboard" terminalId="connector1terminal"/></breadboardView><schematicView><p svgId="connector1pin" layer="schematic" terminalId="connector1terminal"/></schematicView></views></connector>
+    <connector id="connector2" name="SCL" type="male"><description>Main I2C clock</description><views><breadboardView><p svgId="connector2pin" layer="breadboard" terminalId="connector2terminal"/></breadboardView><schematicView><p svgId="connector2pin" layer="schematic" terminalId="connector2terminal"/></schematicView></views></connector>
+    <connector id="connector3" name="SDA" type="male"><description>Main I2C data</description><views><breadboardView><p svgId="connector3pin" layer="breadboard" terminalId="connector3terminal"/></breadboardView><schematicView><p svgId="connector3pin" layer="schematic" terminalId="connector3terminal"/></schematicView></views></connector>
+    <connector id="connector4" name="XDA" type="male"><description>Auxiliary I2C data for an external sensor</description><views><breadboardView><p svgId="connector4pin" layer="breadboard" terminalId="connector4terminal"/></breadboardView><schematicView><p svgId="connector4pin" layer="schematic" terminalId="connector4terminal"/></schematicView></views></connector>
+    <connector id="connector5" name="XCL" type="male"><description>Auxiliary I2C clock for an external sensor</description><views><breadboardView><p svgId="connector5pin" layer="breadboard" terminalId="connector5terminal"/></breadboardView><schematicView><p svgId="connector5pin" layer="schematic" terminalId="connector5terminal"/></schematicView></views></connector>
+    <connector id="connector6" name="AD0" type="male"><description>I2C address select</description><views><breadboardView><p svgId="connector6pin" layer="breadboard" terminalId="connector6terminal"/></breadboardView><schematicView><p svgId="connector6pin" layer="schematic" terminalId="connector6terminal"/></schematicView></views></connector>
+    <connector id="connector7" name="INT" type="male"><description>Interrupt output</description><views><breadboardView><p svgId="connector7pin" layer="breadboard" terminalId="connector7terminal"/></breadboardView><schematicView><p svgId="connector7pin" layer="schematic" terminalId="connector7terminal"/></schematicView></views></connector>
+  </connectors>
+</module>

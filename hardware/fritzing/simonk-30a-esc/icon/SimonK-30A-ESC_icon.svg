@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny" width="0.7874in" height="0.47244in" viewBox="0 0 20 12">
+  <g id="icon">
+    <rect x="4" y="2" width="12" height="8" rx="1" fill="#d9483b" stroke="#99251e" stroke-width="0.5"/>
+    <text x="10" y="5.4" text-anchor="middle" font-family="Droid Sans, sans-serif" font-size="2.1" font-weight="bold" fill="#ffffff">SimonK</text>
+    <text x="10" y="8.2" text-anchor="middle" font-family="Droid Sans, sans-serif" font-size="2.2" font-weight="bold" fill="#ffffff">30A ESC</text>
+  </g>
+</svg>

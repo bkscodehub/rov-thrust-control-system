@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module moduleId="9b8cb220ee3c42cab93e50b205688c32" fritzingVersion="0.9.3b">
+  <version>1</version>
+  <title>LM2596 Adjustable Buck Converter</title>
+  <label>LM2596 Buck</label>
+  <author>bkscodehub</author>
+  <url>https://quartzcomponents.com/collections/all/products/lm2596-buck-converter-power-supply-module</url>
+  <description>Diagrammatic LM2596 adjustable, non-isolated buck converter. Four screw-terminal connections are shown; the product page did not provide verifiable dimensions or exact terminal details. PCB view is a keepout outline only.</description>
+  <tags>
+    <tag>LM2596</tag>
+    <tag>Buck converter</tag>
+    <tag>DC-DC</tag>
+    <tag>Adjustable regulator</tag>
+    <tag>Fritzing user</tag>
+  </tags>
+  <properties>
+    <property name="family">DC-DC converter</property>
+    <property name="type">LM2596 adjustable buck converter module</property>
+    <property name="Advertised current">3 A (from product title; verify module limits)</property>
+    <property name="Topology">Non-isolated step-down</property>
+    <property name="Adjustment">Output voltage trimmer</property>
+    <property name="Terminals">IN+, IN-, OUT+, OUT-</property>
+  </properties>
+  <views>
+    <iconView>
+      <layers image="icon/LM2596-Buck-Converter_icon.svg">
+        <layer layerId="icon"/>
+      </layers>
+    </iconView>
+    <breadboardView>
+      <layers image="breadboard/LM2596-Buck-Converter_breadboard.svg">
+        <layer layerId="breadboard"/>
+      </layers>
+    </breadboardView>
+    <schematicView>
+      <layers image="schematic/LM2596-Buck-Converter_schematic.svg">
+        <layer layerId="schematic"/>
+      </layers>
+    </schematicView>
+    <pcbView>
+      <layers image="pcb/LM2596-Buck-Converter_pcb.svg">
+        <layer layerId="copper0"/>
+        <layer layerId="copper1"/>
+        <layer layerId="silkscreen"/>
+        <layer layerId="outline"/>
+        <layer layerId="keepout"/>
+      </layers>
+    </pcbView>
+  </views>
+  <connectors>
+    <connector id="connector0" name="IN+" type="female"><description>Positive DC input</description><views><breadboardView><p svgId="connector0pin" layer="breadboard" terminalId="connector0terminal"/></breadboardView><schematicView><p svgId="connector0pin" layer="schematic" terminalId="connector0terminal"/></schematicView></views></connector>
+    <connector id="connector1" name="IN-" type="female"><description>Negative DC input; common with OUT-</description><views><breadboardView><p svgId="connector1pin" layer="breadboard" terminalId="connector1terminal"/></breadboardView><schematicView><p svgId="connector1pin" layer="schematic" terminalId="connector1terminal"/></schematicView></views></connector>
+    <connector id="connector2" name="OUT+" type="female"><description>Positive adjustable DC output</description><views><breadboardView><p svgId="connector2pin" layer="breadboard" terminalId="connector2terminal"/></breadboardView><schematicView><p svgId="connector2pin" layer="schematic" terminalId="connector2terminal"/></schematicView></views></connector>
+    <connector id="connector3" name="OUT-" type="female"><description>Negative output; common with IN-</description><views><breadboardView><p svgId="connector3pin" layer="breadboard" terminalId="connector3terminal"/></breadboardView><schematicView><p svgId="connector3pin" layer="schematic" terminalId="connector3terminal"/></schematicView></views></connector>
+  </connectors>
+  <buses>
+    <bus id="common-ground">
+      <nodeMember connectorId="connector1"/>
+      <nodeMember connectorId="connector3"/>
+    </bus>
+  </buses>
+</module>
